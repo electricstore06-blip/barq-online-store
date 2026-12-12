@@ -974,7 +974,7 @@ exports.createOrder = onCall(async request => {
     }
 
     // Calculate totals.
-    const deliveryHalalas = subtotalHalalas > 0 ? 1500 : 0;
+    const deliveryHalalas = 0;
 
     finalTotals = {
       subtotal: subtotalHalalas / 100,
